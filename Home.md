@@ -1,4 +1,4 @@
-suite du wiki situé dans Cart315-Exploratory-Prototype-3
+_**suite du wiki situé dans Cart315-Exploratory-Prototype-3**_
 
 Ce prototype cherche encore une fois à tester des concepts de based pour le jeu qui demeure assez fondamentale.
 
@@ -9,4 +9,44 @@ Suite au dernier test de jeu, voiçi ce que je changer:
 - Les missiles et les cibles sont maintenant disposé sur deux axes en trois dimensions. Une seconde caméra a été ajouté afin de communiquer au joueur la deuxième dimension. Je cherche a tester cette troisième dimension avec les deux radars avec ce prototype en partculier.
 - La Skybox a été remplacé par un ciel texturé pour donner au joueur un meilleur sens de mouvement.
 
-Le but principale du prototype est de tester la troisième dimension et si le joueur peut démêler la complexité que cela engendre. 
+Le but principale du prototype est de tester la troisième dimension et si le joueur peut démêler la complexité que cela engendre.
+
+************************************* 
+
+**Test de jeu première itération**
+
+Ce prototype avait pour but de tester deux choses en particulier. Un nouvel environnement en trois dimensions pour l’intérieur du canon plutôt qu’un affichage en deux dimensions par-dessus l’écran. Un troisième axe dimensionnel pour les missiles et des écrans de types radar permettant de témoigner et de viser avec cette nouvelle dimension.
+
+
+Rare ont été les testeurs qui ont compris de manière effective cette troisième dimension avec les missiles. Le jeu, qui était déjà bien difficile pour beaucoup de joueur, s’est avéré encore plus impraticable. Pourtant, je crois qu’avec un bon tutoriel et une gradation très lente du niveau de difficulté et de la quantité de missiles, cette troisième dimension ajoute beaucoup au jeu et à son world building. Ces deux choses devront, sans l’ombre d’un doute, être les priorités du prochain prototype.
+
+
+Dans un autre ordre d’idée, j’ai reçu plusieurs commentaires positifs sur les nouveaux visuels du canon. D’ailleurs, cela a permis de retirer le conflit et la confusion causé par le passage des contrôles de la souris au clavier.
+
+
+Des points d’intérêts facilement reconnaissable devrait être ajouté dans le dessert afin de montrer clairement au joueur que les différentes vues des radars ne pointent pas dans la même direction. Par exemple, une montagne pourrait être présente sur un des radars, mais pas sur l’autre.
+
+
+Notes-en-vrac :
+
+-	Encore une fois, plusieurs joueurs n’ont pas apprécié les contrôles inversés dans le canon. Je vais renverser cela pour le prochain prototype, je crois qu’ils ont raison.
+
+-	La caméra du canon devrait être limité à l’amplitude « réelle » du canon.
+
+-	Peut-être que les écrans de radar et celui pour viser devraient être placer de façon à pouvoir apercevoir les deux en même temps.
+
+-	Un message de confirmation pourrait être demandé au joueur s’il appui sur « E » pour sortir du canon. Il y a eu plusieurs sorti accidentel de la part des joueurs qui n’avaient pas beaucoup d’expérience avec les jeux sur PC.
+
+-	Régler le bug qui empêche les joueurs de retourner dans le canon après en être sorti sans être forcé de quitter la trigger zone.
+
+-	La plupart des joueurs regardaient seulement un écran à la fois.
+
+-	Les missiles sont encore générés sur une ligne en 2 dimensions!
+
+-	Des boutons différents pour lancer et détoner les missiles!
+
+
+Deux testeurs ont proposé de montrer une flèche qui indiquerait où le canon vise sur les radars. Je crois que c’est une idée qui vaut la peine d’être testé. À prime-à-bord, j’ai l’impression que les joueurs vont arrêter de regarder l’écran de pointe et vont seulement se fier aux radars pour ajuster leurs tirs. Il est peut-être possible qu’avec une flèche assez petite, cette option ne soit pas viable. La flèche pourrait seulement servir d’indicateur et de coup de pouce plutôt que d’une fonctionnalité « brise jeu ».
+
+
+
