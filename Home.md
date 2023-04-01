@@ -1,6 +1,10 @@
 _**suite du wiki situé dans Cart315-Exploratory-Prototype-3**_
 
-Ce prototype cherche encore une fois à tester des concepts de based pour le jeu qui demeure assez fondamentale.
+
+**Première itération: Hypothèse**
+
+
+Ce prototype cherche encore une fois à tester des concepts de base pour le jeu qui demeure assez fondamentale.
 
 Suite au dernier test de jeu, voiçi ce que je changer:
 
@@ -13,7 +17,7 @@ Le but principale du prototype est de tester la troisième dimension et si le jo
 
 ************************************* 
 
-**Test de jeu première itération**
+**Première itération: Test de jeu**
 
 Ce prototype avait pour but de tester deux choses en particulier. Un nouvel environnement en trois dimensions pour l’intérieur du canon plutôt qu’un affichage en deux dimensions par-dessus l’écran. Un troisième axe dimensionnel pour les missiles et des écrans de types radar permettant de témoigner et de viser avec cette nouvelle dimension.
 
@@ -80,7 +84,29 @@ Changements :
 -	Un enregistrement sonore explique au joueur comment jouer pendant le tutoriel.
 
 
-*********
+*******************************************
+
+
+**Deuxième itération: Test de jeu**
+
+
+Bien que le tutoriel que j’ai ajouté ainsi que les directions sonores ont permis à beaucoup plus de testeurs de comprendre les relations entre les différents écrans ainsi que les principes fondamentaux qui permettent de contrer les missiles, ce ne fut toujours pas un succès unanime.
+
+
+Je remarque que les joueurs qui semblent détenir plus d’expérience en jeu vidéo semblent comprendre sans problèmes alors que ceux qui sont moins expérimentés ont besoin de beaucoup plus d’explications. Je crois qu’il me faudra faire un choix et diriger le design vers un seul de ces deux joueurs types.
+
+
+Le tutoriel pourrait être plus spécifique et lent. Le jeu pourrait être mis sur pause alors que des pointeurs visuels montreraient au joueur exactement où regarder. Les messages audios pourraient être transcrits de façon concise, en anglais et sous la forme de texte à l’écran.
+
+
+Cependant, je suis assez satisfait car, même sans ces améliorations au tutoriel, une majorité de joueurs semblaient avoir compris la relation entre le radar et l’écran de visée. 
+
+
+La flèche qui permet au joueur de voir dans quelle direction le canon pointe sur les écrans radars a été, comme je le craignais, utilisée par beaucoup en substitution totale à l’écran de visée. Plusieurs testeurs ne regardaient pas du tout l’écran de visée et tentaient de se fier uniquement à la flèche pour prépare leurs tirs. Cette flèche avait pour but de clarifier la différence entre le radar frontal et les radars de côté. Selon le test de jeu, je réalise qu’il n’est pas intuitif de viser en utilisant cette flèche puisqu’elle représente seulement un axe cartésien à la fois. Il est beaucoup plus facile de viser dans l’espace en trois dimensions avec l’écran prévu à cet effet. Pourtant, plusieurs joueurs tentaient uniquement de visée avec les flèches et rataient leurs cibles lamentablement. (lol) Je réalise que la flèche pourrait être uniquement présente dans le tutoriel alors que la relation de visée et de radar est expliquée au joueur. Il faudrait ensuite la faire disparaître afin d’éviter la distraction inutile qu’elle peut causer.
+
+
+J’ai aussi réalisé qu’il suffisait seulement de quelques missiles pour que le joueur se retrouve complètement débordé. Le prochain prototype devra se concentrer sur la _gameplay loop_. Je pense à un système de vagues de missiles. Le joueur pourra sortir du canon entre les vagues afin de réparer les dégâts et se préparer à la prochaine vague.
+
 
 
 
