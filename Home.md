@@ -61,6 +61,25 @@ Considérant le problème majeur où la grande majorité des testeurs n’arriva
 En demandant au joueur de défendre trois missiles solitaires consécutifs, je veux savoir si le joueur va comprendre la relation en trois dimensions qui existe entre les quatre écrans que l’on retrouve à l’intérieur du canon. En défendant un seul missile à la fois au début, j’espère aussi communiquer au joueur qu’il doit prévoir la trajectoire des missiles et détonner ses anti-missiles au moment opportun en se servant des radars pour juger des distances.
 
 
+Changements :
+
+-	J’ai retiré les contrôles inversés dans le canon puisque cela semblait rendre beaucoup de joueur confus.
+
+-	Si le joueur sort du canon par accident, il peut maintenant y retourner sans avoir à sortir de la trigger zone.
+
+-	Les missiles sont maintenant créés dans une zone en deux dimensions au-dessus du joueur plutôt que le long d’une ligne.
+
+-	Une flèche, visible sur les radars, permet au joueur de voir dans quelle direction il vise.
+
+-	La vitesse des projectiles anti-missiles a été augmenté pour que les erreurs soit plus facile à rattraper.
+
+-	Des montagnes ont été ajouter dans l’espace. Elles sont visibles sur les radars et montre plus clairement les différences entre les vues de devant et de côté.
+
+-	Une phase de tutoriel doit être complété avant que les missiles multiples commencent à être généré.
+
+-	Un enregistrement sonore explique au joueur comment jouer pendant le tutoriel.
+
+
 *********
 
 
