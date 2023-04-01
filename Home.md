@@ -49,4 +49,22 @@ Notes-en-vrac :
 Deux testeurs ont proposé de montrer une flèche qui indiquerait où le canon vise sur les radars. Je crois que c’est une idée qui vaut la peine d’être testé. À prime-à-bord, j’ai l’impression que les joueurs vont arrêter de regarder l’écran de pointe et vont seulement se fier aux radars pour ajuster leurs tirs. Il est peut-être possible qu’avec une flèche assez petite, cette option ne soit pas viable. La flèche pourrait seulement servir d’indicateur et de coup de pouce plutôt que d’une fonctionnalité « brise jeu ».
 
 
+******************************************
+
+
+**Deuxième itération: Hypothèse**
+
+
+Considérant le problème majeur où la grande majorité des testeurs n’arrivaient pas à comprendre la relation entre l’écran de visée ainsi que les écrans de type radars, ce prototype sert à tester un tutoriel simple et des repèrent visuels plus flagrants.
+
+
+En demandant au joueur de défendre trois missiles solitaires consécutifs, je veux savoir si le joueur va comprendre la relation en trois dimensions qui existe entre les quatre écrans que l’on retrouve à l’intérieur du canon. En défendant un seul missile à la fois au début, j’espère aussi communiquer au joueur qu’il doit prévoir la trajectoire des missiles et détonner ses anti-missiles au moment opportun en se servant des radars pour juger des distances.
+
+
+*********
+
+
+
+
+
 
