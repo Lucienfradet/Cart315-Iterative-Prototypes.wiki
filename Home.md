@@ -107,6 +107,39 @@ La flèche qui permet au joueur de voir dans quelle direction le canon pointe su
 
 J’ai aussi réalisé qu’il suffisait seulement de quelques missiles pour que le joueur se retrouve complètement débordé. Le prochain prototype devra se concentrer sur la _gameplay loop_. Je pense à un système de vagues de missiles. Le joueur pourra sortir du canon entre les vagues afin de réparer les dégâts et se préparer à la prochaine vague.
 
+-------------------------------
+
+
+**Troisième itération: Hypothèse**
+
+
+Ce prototype a pour but de tester une première version de la gameplay loop. Le jeu doit être capable de se réinitaliser lui-même si le joueur ratte trop de missile. Des indicateurs doivent permettre au joueur de réaliser qu'il a perdu et que le jeu recommence. Les missiles doivent être généré en vagues, très facile au début et de plus en plus difficile.
+
+Je veux tester le niveau de difficultés. J'ai choisis de me concentrer sur les joueur qui on un peu plus d'expérience en jeu vidéo. Il ne serait pas judicieux d'essayer d'accomoder tout les types de joueurs à la fois. Prenant pour acquis qu'avec un peu plus de temps, même les joueurs moins expérimentés finiraient par comprendre, comme les joueur possédant une meilleure littéracie de jeu. Les systèmes destinées à permettre à tout les types de joueurs de comprendre la relation entre les radars, tel que la flèche de visée, doivent être retiré étant donné qu'il vont à l'encontre du but recherché.
+
+
+Changements:
+
+
+- Le tutoriel peut maintenant être désactivé en appuyant sur "P"
+
+
+- Le jeu se rappelle si le joueur a déjà fait ou sauté le tutoriel et l'omet automatiquement si c'est le cas.
+
+
+- Les missiles qui touche les monolithes change la couleur de ceux-ci. S'il sont tous touché, le joueur doit recommencer du début.
+
+
+- Le joueur peut sortir du canon et "réparer" les monolithes entre les vagues de missiles.
+
+
+- Les missiles viennent maintenant en vagues. Un nombre fixe est atteint à une fréquence d'initialisation aléatoire. Ces valeurs augmentent après chacune des vagues. Le joueur a du temps entre les vagues pour réparer les monolithes.
+
+
+-* La flèche de visé est seulement visible pendant le tutoriel.
+
+
+-* Un nombre indiquant les vagues est présent sur un des écran du radar.
 
 
 
