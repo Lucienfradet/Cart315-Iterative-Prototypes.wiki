@@ -136,11 +136,37 @@ Changements:
 - Les missiles viennent maintenant en vagues. Un nombre fixe est atteint à une fréquence d'initialisation aléatoire. Ces valeurs augmentent après chacune des vagues. Le joueur a du temps entre les vagues pour réparer les monolithes.
 
 
--* La flèche de visé est seulement visible pendant le tutoriel.
+- La flèche de visé est seulement visible pendant le tutoriel.
 
 
--* Un nombre indiquant les vagues est présent sur un des écran du radar.
+- Un nombre indiquant les vagues est présent sur un des écran du radar.
 
+
+*******************************************
+
+
+**Troisième itération: Test de jeu**
+
+
+J'ai eu beaucoup de difficulté avec cette version du jeu. Une multitude de problèmes sont venus entraverez le bon fonctionnement des playtests.
+
+
+Par contre, la fonctionnalité principale qui permet au joueur de sortir du canon et de réparer les monolithes avant le début de la vague suivante a été implémentée avec succès.
+
+
+Les joueurs qui ont essayé cette fonctionnalité ont trouvé que, de manière générale, cela rajoutait un meilleur sens de progression et de variation au jeu. Certains m’ont fait part du fait qu’ils auraient aimé une interaction plus engageante pour effectuer la réparation. En ce moment, il suffit seulement d’appuyer sur une touche devant le monolithe que l’on souhaite réparer. J’ai pensé à la possibilité d’utiliser des objets/outils que le joueur devrait chercher dans le désert. Cela permettrait d’ailleurs, au désert de sembler moins vide.
+
+
+Un chiffre représentant le numéro de la vague à laquelle le joueur s’est rendu n’a toujours pas été implémenté. C’était mon plan pourtant. Cela aurait permis de communiquer un meilleur sens de progression aux joueurs.
+
+
+Plusieurs joueurs ont été déçus de ne plus avoir accès à la flèche de visée à partir du moment où les  vagues de missiles commencent. Je suis très content de cette réaction. C’était une mécanique qui était facilement exploitable et gâchait, selon moi, le gameplay ainsi que la difficulté du jeu. Je le rappelle, l’idée est que le joueur jongle entre différents écrans afin de viser ses tirs. La flèche est présente pendant le tutoriel afin de permettre au joueur de se familiariser avec les contrôles. Par la suite, le joueur doit apprendre à regarder à plusieurs endroits en même temps. Par contre, la quantité de missiles générés par chacune des vagues est,  encore une fois, trop élevée. Le jeu doit être plus facile au début pour permettre aux nouveaux joueurs de s’adapter et témoigner de leur propre progression.
+
+
+Pendant le test, je me suis rendu compte que le système qui décide des cibles pour les missiles est erroné. Il ne permet pas aux missiles de choisir des cibles qui n’ont pas déjà été ciblées. Ceci doit être réglé rapidement.
+
+
+Finalement, je crois qu’en ajoutant du son ainsi qu’un témoin visuel qui informe le joueur de l’arrivée de la prochaine vague est très important à implémenter avant la remise finale.
 
 
 
